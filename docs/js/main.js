@@ -40,15 +40,6 @@
           if (!destino) return;
 
           eventoClic.preventDefault();
-          if (selector === "#contacto") {
-            const margenContacto = window.matchMedia("(max-width: 600px)").matches ? 30 : 10;
-            const posicionContacto = window.scrollY + destino.getBoundingClientRect().top + margenContacto;
-            window.scrollTo({
-              top: posicionContacto,
-              behavior: movimientoReducido ? "auto" : "smooth"
-            });
-            return;
-          }
           destino.scrollIntoView({
             behavior: movimientoReducido ? "auto" : "smooth",
             block: "start"
@@ -167,6 +158,35 @@
         });
       };
 
+      const selectorTaberu = document.querySelector(".taberu-opciones");
+      const opcionesTaberu = document.querySelectorAll(".taberu-opciones button");
+      const escenaTaberu = document.querySelector(".taberu-escena");
+
+      const mostrarVistaTaberu = (seleccionado) => {
+        const siguiente = seleccionado.nextElementSibling || opcionesTaberu[0];
+        escenaTaberu.dataset.vista = seleccionado.getAttribute("aria-controls").slice("vista-".length);
+        opcionesTaberu.forEach((boton) => {
+          const id = boton.getAttribute("aria-controls");
+          const activa = boton === seleccionado;
+          boton.setAttribute("aria-pressed", String(activa));
+          boton.classList.toggle("taberu-siguiente", boton === siguiente);
+          document.getElementById(id).hidden = !activa;
+        });
+      };
+
+      if (escenaTaberu && selectorTaberu && opcionesTaberu.length) {
+        mostrarVistaTaberu(selectorTaberu.querySelector('button[aria-pressed="true"]') || opcionesTaberu[0]);
+        if (!movimientoReducido && "IntersectionObserver" in window) {
+          const observadorTaberu = new IntersectionObserver(([entrada]) => {
+            selectorTaberu.classList.toggle("visible", entrada.intersectionRatio >= .8);
+          }, { threshold: .8 });
+          observadorTaberu.observe(selectorTaberu);
+        }
+        opcionesTaberu.forEach((boton) => {
+          boton.addEventListener("click", () => mostrarVistaTaberu(boton));
+        });
+      }
+
       const heroSection = document.querySelector(".hero");
       const escenaHero = document.querySelector("[data-escena-3d]");
 
@@ -193,20 +213,6 @@
             escenaHero.style.setProperty("--rot-y", "0deg");
           });
         }
-
-        /* El panel de autogestión conserva su propia zona de interacción. */
-        document.querySelectorAll("[data-panel-3d]").forEach((escena) => {
-          escena.addEventListener(
-            "pointermove",
-            (eventoPuntero) => programarParalaje(escena, escena, eventoPuntero),
-            { passive: true }
-          );
-
-          escena.addEventListener("pointerleave", () => {
-            escena.style.setProperty("--rot-x", "7deg");
-            escena.style.setProperty("--rot-y", "-10deg");
-          });
-        });
 
         document.querySelectorAll("[data-inclinacion]").forEach((tarjeta) => {
           const intensidad = Number(tarjeta.dataset.inclinacion || 5);

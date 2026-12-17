@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 245" fill="none" stroke="white">
+  <title>Visor de cámara fotográfica</title>
+  <path opacity=".25" d="M120 0V245M240 0V245M0 82H360M0 163H360"/>
+  <path d="M16 42V16H42M318 16H344V42M16 203V229H42M318 229H344V203" stroke-width="3"/>
+  <g stroke="#ffda63" stroke-width="2">
+    <path d="M150 110V99H162M198 99H210V110M150 134V145H162M198 145H210V134M174 122H186M180 116V128"/>
+  </g>
+  <rect x="30" y="30" width="50" height="22" rx="5" fill="#131315" fill-opacity=".8" stroke="none"/>
+  <circle cx="41" cy="41" r="4" fill="#ff464d" stroke="none"/>
+  <path d="M299 32H326V45H299ZM329 36V41" stroke-width="2"/>
+  <path d="M302 35H321V42H302Z" fill="white"/>
+  <g font-size="12" font-family="monospace" font-weight="bold" fill="white" stroke="none">
+    <text x="50" y="45">RAW</text>
+    <rect x="77" y="197" width="206" height="25" rx="5" fill="#121214" opacity=".85"/>
+    <text x="180" y="214" text-anchor="middle">1/125   F2.8   ISO 400</text>
+  </g>
+</svg>

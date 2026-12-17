@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 316" font-family="Arial,sans-serif" font-weight="bold">
+  <title>Plano de Bar Tokyo con nueve mesas y dos sectores</title>
+  <defs>
+    <pattern id="madera" width="98" height="32" patternUnits="userSpaceOnUse">
+      <path d="M0 0H98M0 16H98M15 0V16M65 16V32" stroke="#736950" opacity=".13" fill="none"/>
+    </pattern>
+    <pattern id="baldosas" width="13" height="13" patternUnits="userSpaceOnUse">
+      <path d="M0 13V0H13" stroke="#9babae" fill="none" opacity=".55"/>
+    </pattern>
+    <linearGradient id="brillo" x2="0" y2="1">
+      <stop stop-color="#fff" stop-opacity=".2"/><stop offset="1" stop-color="#000" stop-opacity=".04"/>
+    </linearGradient>
+    <g id="sillas" stroke="#000" stroke-opacity=".35">
+      <rect x="-35" y="-21" width="9" height="18" rx="3"/>
+      <rect x="-35" y="3" width="9" height="18" rx="3"/>
+    </g>
+    <g id="mesa" fill="currentColor">
+      <rect x="-24" y="-20" width="48" height="48" rx="8" fill="#000" opacity=".16"/>
+      <use href="#sillas"/><use href="#sillas" transform="scale(-1 1)"/>
+      <rect x="-24" y="-24" width="48" height="48" rx="7" stroke="#000" stroke-opacity=".32"/>
+      <rect x="-23" y="-23" width="46" height="46" rx="6" fill="url(#brillo)"/>
+      <path d="M-17 -22H17" stroke="white" opacity=".36"/>
+    </g>
+    <g id="maceta">
+      <circle cy="2" r="16" fill="#000" opacity=".1"/>
+      <circle r="14" fill="#a56849" stroke="#f3c399" stroke-width="3"/>
+      <ellipse cy="1" ry="8" rx="19" fill="#477654" transform="rotate(32)"/>
+      <ellipse ry="8" rx="19" fill="#608d56" transform="rotate(115)"/>
+      <ellipse rx="13" ry="6" fill="#88ac65" transform="rotate(-18)"/>
+      <ellipse cy="-4" rx="4" ry="8" fill="#b2c881" transform="rotate(-54)"/>
+    </g>
+    <g id="quemador">
+      <circle r="8" fill="#30343b" stroke="#12161d"/>
+      <circle r="4" fill="#161920" stroke="#686c6f"/>
+    </g>
+    <g id="puerta" fill="none">
+      <path d="M-18 0H18" stroke="#f9f7ed" stroke-width="7"/>
+      <path d="M-16 0A32 32 0 0 1 16 -32" stroke="#785239" stroke-dasharray="3 2"/>
+      <path d="M16 -32V0" stroke="#996342" stroke-width="4"/>
+    </g>
+  </defs>
+  <rect width="520" height="316" fill="#e6e9eb"/>
+  <rect x="354" width="166" height="316" fill="#e2ebda"/>
+  <rect width="520" height="316" fill="url(#madera)"/>
+  <path d="M354 0V316" stroke="#769e7c" stroke-width="3"/>
+  <rect width="188" height="72" fill="#d6dedd"/>
+  <rect width="188" height="72" fill="url(#baldosas)"/>
+  <rect x="4" y="4" width="180" height="25" rx="3" fill="#aab5b9" stroke="#8e999c"/>
+  <rect x="9" y="5" width="47" height="23" rx="3" fill="#585f66"/>
+  <use href="#quemador" x="21" y="16"/><use href="#quemador" x="44" y="16"/>
+  <rect x="63" y="7" width="34" height="19" rx="3" fill="#c5e5f0" stroke="white" stroke-width="2"/>
+  <circle cx="80" cy="13" r="2" fill="#82939a"/>
+  <rect x="103" y="5" width="47" height="23" rx="3" fill="#585f66"/>
+  <use href="#quemador" x="115" y="16"/><use href="#quemador" x="138" y="16"/>
+  <circle cx="167" cy="16" r="10" fill="white" stroke="#8e999c"/><circle cx="167" cy="16" r="7" fill="#eaeaea"/>
+  <path d="M0 72H188V0" stroke="#454d56" stroke-width="5" fill="none"/>
+  <use href="#puerta" x="155" y="72"/>
+  <rect x="206" y="4" width="134" height="62" rx="5" fill="#efd2ac" stroke="#b08962"/>
+  <rect x="210" y="13" width="126" height="24" rx="3" fill="#b97e50"/>
+  <rect x="250" y="10" width="43" height="25" rx="4" fill="#444851"/>
+  <rect x="256" y="6" width="31" height="13" rx="2" fill="#cfebda" stroke="#333"/>
+  <path d="M256 24H287M256 29H287" stroke="#bbb" stroke-width="3" stroke-dasharray="4 3"/>
+  <g font-size="15" text-anchor="middle" fill="#232732">
+    <rect x="42" y="36" width="73" height="26" rx="6" fill="#fff" opacity=".85"/>
+    <text x="78" y="54">Cocina</text><text x="273" y="56">Caja</text>
+    <rect x="9" y="84" width="78" height="25" rx="5" fill="#3d5063"/>
+    <text x="48" y="101" fill="white">Interior</text>
+    <rect x="365" y="12" width="78" height="25" rx="5" fill="#3b5a48"/>
+    <text x="404" y="30" fill="white">Terraza</text>
+  </g>
+  <use href="#maceta" x="492" y="24"/><use href="#maceta" x="492" y="67"/>
+  <use href="#maceta" x="24" y="293"/><use href="#maceta" x="328" y="293"/>
+  <use href="#puerta" transform="translate(354 196) rotate(90)"/>
+  <path d="M0 310H148M204 310H354" stroke="#49515b" stroke-width="6"/>
+  <use href="#puerta" transform="translate(176 310) scale(1.6 1.3)"/>
+  <g font-size="23" fill="#18191b" text-anchor="middle">
+    <use href="#mesa" color="#fff" x="70" y="151"/><text x="70" y="159">1</text>
+    <use href="#mesa" color="#d91a2c" x="177" y="151"/><text x="177" y="159" fill="white">2</text>
+    <use href="#mesa" color="#e0b149" x="284" y="151"/><text x="284" y="159">3</text>
+    <use href="#mesa" color="#d91a2c" x="70" y="244"/><text x="70" y="252" fill="white">4</text>
+    <use href="#mesa" color="#fff" x="177" y="244"/><text x="177" y="252">5</text>
+    <rect x="241" y="211" width="86" height="66" rx="13" fill="#198652" fill-opacity=".1" stroke="#198652" stroke-width="2" stroke-dasharray="5 4"/>
+    <use href="#mesa" color="#179653" x="284" y="244"/><text x="284" y="252" fill="white">6</text>
+    <use href="#mesa" color="#fff" x="415" y="85"/><text x="415" y="93">7</text>
+    <use href="#mesa" color="#e0b149" x="415" y="171"/><text x="415" y="179">8</text>
+    <use href="#mesa" color="#fff" x="415" y="257"/><text x="415" y="265">9</text>
+  </g>
+</svg>

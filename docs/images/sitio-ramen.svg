@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" font-family="Arial, sans-serif">
+  <title>Ejemplo de página de un restaurante de ramen</title>
+  <defs>
+    <linearGradient id="sol" x2=".6" y2="1">
+      <stop stop-color="#ff8130"/><stop offset="1" stop-color="#d21b27"/>
+    </linearGradient>
+    <g id="cebollin" fill="#488048" stroke="#94af58" stroke-width="3">
+      <ellipse rx="5" ry="3"/><ellipse cx="12" cy="-5" rx="4" ry="3"/>
+    </g>
+    <g id="huevo">
+      <ellipse rx="23" ry="16" fill="#fff5da" stroke="#351c19" stroke-width="2"/>
+      <ellipse rx="12" ry="10" fill="#ffab19"/><ellipse rx="7" ry="6" fill="#ed6916"/>
+    </g>
+  </defs>
+  <rect width="100%" height="100%" fill="#fff1d9"/>
+  <svg viewBox="0 0 540 258" preserveAspectRatio="xMidYMin meet">
+    <path fill="#e3dac9" d="M0 0H540V26H0z"/>
+    <circle cx="16" cy="13" r="4" fill="#d83f2d"/><circle cx="29" cy="13" r="4" fill="#d69c28"/><circle cx="42" cy="13" r="4" fill="#6d9958"/>
+    <rect x="182" y="6" width="176" height="14" rx="7" fill="#fff9ee"/>
+    <text x="270" y="16.5" font-size="10" text-anchor="middle" fill="#5c544e">Bar Tokyo · Inicio</text>
+  </svg>
+  <svg viewBox="0 0 540 258">
+    <circle cx="407" cy="167" r="127" fill="url(#sol)"/>
+    <g fill="#291610" font-weight="bold">
+      <circle cx="36" cy="55" r="9" fill="#db291e"/>
+      <text x="51" y="60" font-size="14" letter-spacing="1">BAR TOKYO</text>
+      <text x="24" y="119" font-size="44" letter-spacing="-2.4">Ramen de</text>
+      <text x="24" y="161" font-size="44" letter-spacing="-2.4">la casa<tspan fill="#ce2818">.</tspan></text>
+      <rect x="28" y="189" width="135" height="36" rx="18"/>
+      <text x="46" y="212" font-size="14" fill="#fff7e7">Ver la carta</text>
+      <path d="M131 207h14m-6-6 6 6-6 6" stroke="white" fill="none" stroke-width="2"/>
+    </g>
+    <g transform="translate(400 152)" stroke="#311d1b" stroke-width="3" stroke-linejoin="round">
+      <ellipse cy="83" rx="98" ry="8" fill="#752114" opacity=".35" stroke="none"/>
+      <rect x="-44" y="65" width="88" height="16" rx="6" fill="#fff6e6"/>
+      <path d="M-106 0C-95 100 95 100 106 0Z" fill="#fff8e9"/>
+      <path d="M-94 23Q0 76 94 23" stroke="#cc2630" stroke-width="9" fill="none"/>
+      <path d="M-83 41Q0 84 83 41" stroke="#cc2630" stroke-width="3" fill="none"/>
+      <ellipse rx="106" ry="34" fill="#fff1d3"/>
+      <ellipse rx="98" ry="28" fill="#a0361d" stroke-width="2"/>
+      <path d="M-88-12 -80-56 -32-39 -46-7Z" fill="#263c31"/>
+      <path d="M-60-14 -50-63 -8-55 -21-11Z" fill="#36533a"/>
+      <path d="M-3-58 106-108 109-102 -3-55Z M-3-51 118-90 121-84 -3-48Z" fill="#311d1b" stroke-width="1.5"/>
+      <g stroke="#ffd36b" stroke-width="5" fill="none" stroke-linecap="round">
+        <path d="M-22 8C0-18-16-52-4-56S-5-19 4-8 23-9 33 3"/>
+        <path d="M-7 8C18-5-6-54 8-56S14-19 22-14 42-19 47-9"/>
+        <path d="M4 9C30 4 7-42 19-59S22-17 37-19"/>
+        <path d="M-40 8Q-18 18 1 13T53 10M-29 18Q-4 24 29 19"/>
+      </g>
+      <use href="#huevo" transform="translate(-61 -9) rotate(-24)"/>
+      <use href="#huevo" transform="translate(-39 0) rotate(12)"/>
+      <g fill="#dc8560" stroke-width="2">
+        <ellipse cx="68" cy="-12" rx="22" ry="13"/>
+        <ellipse cx="58" cy="0" rx="24" ry="14"/>
+        <path d="M40 0Q55-13 73-1Q63 12 52 2Q53-4 61 0" stroke="#ffce99" fill="none"/>
+      </g>
+      <use href="#cebollin" x="-66" y="10"/><use href="#cebollin" x="20" y="4"/>
+      <use href="#cebollin" x="-21" y="-10"/><use href="#cebollin" x="40" y="16"/>
+      <path d="M-30-79q-8-7 0-14t-1-14M-7-73q-6-6 1-14" fill="none" stroke="#fff2ce" stroke-linecap="round"/>
+    </g>
+  </svg>
+</svg>

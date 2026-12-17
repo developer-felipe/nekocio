@@ -33,6 +33,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@500;700;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/taberu.css">
   <link rel="stylesheet" href="css/contacto.css">
 </head>
 
@@ -49,7 +50,7 @@
 
       <nav class="nav-enlaces" id="menu-principal" aria-label="Navegación principal">
         <a href="#servicios">Servicios</a>
-        <a href="#control">Autogestión</a>
+        <a href="#taberu">Taberú</a>
         <a href="#proceso">Proceso</a>
         <a href="#contacto">Contacto</a>
       </nav>
@@ -73,14 +74,14 @@
           </h1>
 
           <p class="hero-bajada">
-            Diseñamos una presencia digital coherente para que tu negocio aparezca, se entienda y genere confianza:
+            Ayudamos a que tus clientes encuentren tu local, conozcan tu propuesta y elijan visitarte.
           </p>
 
           <div class="hero-pilares" aria-label="Servicios principales">
-            <span>Mayor alcance en Google Maps</span>
-            <span>Página Web y carta gastronomica</span>
+            <span>Google Maps</span>
+            <span>Página web</span>
             <span>Fotografía de espacios</span>
-            <span>Reseña NFC</span>
+            <span>Reseñas en Google</span>
             <span>Carta QR</span>
           </div>
 
@@ -115,30 +116,30 @@
             <div class="tarjeta-orbita mapa" aria-hidden="true">
               <small>Google Maps</small>
               <strong>Tu negocio bien configurado</strong>
-              <div class="mapa-mini"><span class="pin-mini"></span></div>
+              <img class="orbita-vista" src="images/ruta.svg" width="300" height="120" alt="">
             </div>
 
             <div class="tarjeta-orbita web" aria-hidden="true">
               <small>Landing page</small>
-              <strong>Una experiencia propia</strong>
-              <div class="browser-mini">
-                <div class="browser-mini-barra"><i></i><i></i><i></i></div>
-                <div class="browser-mini-cuerpo"><b></b><span></span></div>
+              <strong>Tu propia página web</strong>
+              <div class="orbita-vista web-mini">
+                <b>Bar Tokyo</b>
+                <span>Ver carta ↗</span>
               </div>
             </div>
 
             <div class="tarjeta-orbita camara" aria-hidden="true">
-              <small>Audiovisual</small>
-              <strong>Escenas que venden</strong>
-              <div class="camara-mini"><span class="lente-mini"></span><span>REC ●</span></div>
+              <small>Fotografía</small>
+              <strong>Tu local en foco</strong>
+              <img class="orbita-vista visor" src="images/visor.svg" width="360" height="245" alt="">
             </div>
 
             <div class="tarjeta-orbita menu" aria-hidden="true">
               <small>Carta digital</small>
               <strong>Siempre actualizada</strong>
               <div class="menu-mini">
-                <p><span>Especialidad</span><span>$12.900</span></p>
-                <p><span>Cóctel de autor</span><span>$7.500</span></p>
+                <span><img src="images/ramen-thumb.jpg" alt="" width="26" height="26">Ramen <b>$9.900</b></span>
+                <span><img src="images/gyozas-thumb.jpg" alt="" width="26" height="26">Gyozas <b>$4.500</b></span>
               </div>
             </div>
           </div>
@@ -176,7 +177,7 @@
           <article class="problema-card" data-inclinacion="6">
             <div class="problema-numero"><span>03 · CONVERSIÓN</span><b>選</b></div>
             <h3>Tu negocio también funciona en digital.</h3>
-            <p>Google Maps optimizado, carta digital autogestionable, fotografía de ambiente y soportes QR/NFC conectan la experiencia del local con el entorno digital.</p>
+            <p>Tus clientes pueden encontrarte en Google Maps, conocer el ambiente a través de tus fotos y consultar tu carta digital con un código QR.</p>
             <span class="problema-onda" aria-hidden="true"></span>
           </article>
         </div>
@@ -193,8 +194,7 @@
         </div>
 
         <div class="servicios-grid">
-          <div class="revelar revelar-delay-1" data-col="6" data-col-md="6">
-          <article class="servicio-card google" data-inclinacion="5">
+          <article class="servicio-card google revelar revelar-delay-1" data-col="6" data-col-md="6">
             <div class="servicio-top">
               <span class="servicio-indice">01 · Google Maps</span>
               <span class="servicio-icono" aria-hidden="true">
@@ -202,141 +202,48 @@
               </span>
             </div>
             <div class="servicio-visual servicio-visual--google" aria-hidden="true">
-              <div class="maps-ui">
-                <div class="maps-ui__listing">
-                  <div class="maps-ui__thumb">
-                    <img src="images/restaurant-thumb.jpg" alt="" loading="lazy">
+              <div class="muestra-servicio ficha-local">
+                <img class="ficha-mapa" src="images/ruta.svg" width="300" height="120" alt="" loading="lazy">
+                <div class="ficha-datos">
+                  <img class="ficha-foto" src="images/restaurant-thumb.jpg" alt="" loading="lazy">
+                  <div>
+                    <strong>Bar Tokyo</strong>
+                    <div class="ficha-puntaje">4,6 <span class="estrellas">★★★★★</span> <span>(128)</span></div>
+                    <span class="ficha-horario"><b>Abierto</b> · Hasta las 21:30</span>
                   </div>
-
-                  <div class="maps-ui__content">
-                    <strong>Tu negocio</strong>
-                    <small><b>4.6</b> <span class="maps-ui__stars">★★★★★</span> · 128 reseñas · <span class="maps-ui__open">Abierto</span></small>
-
-                    <div class="maps-ui__details">
-                      <div class="maps-ui__info-line">
-                        <span class="maps-ui__info-icon maps-ui__info-icon--clock" aria-hidden="true">
-                          <svg class="maps-ui__info-svg" viewBox="0 0 24 24" fill="none">
-                            <circle cx="12" cy="12" r="8" stroke-width="2"></circle>
-                            <path d="M12 7.5V12L15 14" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
-                          </svg>
-                        </span>
-                        <span><span class="maps-ui__info-accent">Abierto</span> · Cierra a las 09:30 p.m.</span>
-                      </div>
-
-                      <div class="maps-ui__info-line">
-                        <span class="maps-ui__info-icon maps-ui__info-icon--check" aria-hidden="true">
-                          <svg class="maps-ui__info-svg" viewBox="0 0 24 24" fill="none">
-                            <path d="M6.5 12.5L10.2 16L17.5 8.5" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path>
-                          </svg>
-                        </span>
-                        <span>Comidas en hora feliz · Buenos cócteles · Opciones veganas</span>
-                      </div>
-                    </div>
+                  <div class="ficha-ruta">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                      <path d="M10.6 2.4a2 2 0 0 1 2.8 0l8.2 8.2a2 2 0 0 1 0 2.8l-8.2 8.2a2 2 0 0 1-2.8 0l-8.2-8.2a2 2 0 0 1 0-2.8Z"/>
+                      <path fill="#fff" d="M7 15v-4a1 1 0 0 1 1-1h5V7l4 4-4 4v-3H9v3Z"/>
+                    </svg>
+                    <span>Cómo llegar</span>
                   </div>
-
-                  <div class="maps-ui__actions">
-                    <span class="maps-ui__action maps-ui__action--call">
-                      <svg class="maps-ui__action-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                        <path d="M7.4 3.8 5.2 5.2c-.7.5-1 1.4-.7 2.2 1.7 5.5 6 9.8 11.5 11.5.8.3 1.7 0 2.2-.7l1.4-2.2c.4-.7.3-1.6-.3-2.1l-2.4-2c-.6-.5-1.4-.5-2 0l-1.3 1c-1.8-.9-3.2-2.3-4.1-4.1l1-1.3c.5-.6.5-1.4 0-2l-2-2.4c-.5-.6-1.4-.7-2.1-.3Z" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>
-                      </svg>
-                      Llamar
-                    </span>
-                    <span class="maps-ui__action maps-ui__action--menu">
-                      <svg class="maps-ui__action-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                        <rect x="5" y="3.5" width="14" height="17" rx="2.2" stroke-width="1.8"></rect>
-                        <path d="M8.5 8h7M8.5 12h7M8.5 16h4.5" stroke-width="1.8" stroke-linecap="round"></path>
-                      </svg>
-                      Ver menú
-                    </span>
-                    <span class="maps-ui__action maps-ui__action--web">
-                      <svg class="maps-ui__action-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                        <circle cx="12" cy="12" r="8.5" stroke-width="1.8"></circle>
-                        <path d="M3.8 12h16.4M12 3.5c2.1 2.3 3.2 5.1 3.2 8.5S14.1 18.2 12 20.5M12 3.5C9.9 5.8 8.8 8.6 8.8 12s1.1 6.2 3.2 8.5" stroke-width="1.8" stroke-linecap="round"></path>
-                      </svg>
-                      Sitio web
-                    </span>
-                  </div>
-                </div>
-
-                <div class="maps-ui__map">
-<svg class="maps-ui__map-svg" viewBox="0 0 360 360" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <filter id="pin-shadow" x="-30%" y="-30%" width="160%" height="160%">
-      <feDropShadow dx="0" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.3"/>
-    </filter>
-  </defs>
-
-  <rect width="360" height="360" class="bg-land" />
-
-  <path class="bg-park" d="M -10,-10 H 140 V 100 H -10 Z M 210,240 H 370 V 370 H 210 Z" />
-  <path class="bg-water" d="M 280,-10 C 280,80 270,140 370,210 V -10 Z" />
-
-  <g id="road-borders">
-    <path class="road-base road-border size-sec-border" d="M -20,70 L 380,70" />
-    <path class="road-base road-border size-sec-border" d="M -20,290 L 380,290" />
-    <path class="road-base road-border size-sec-border" d="M 80,-20 L 80,380" />
-    <path class="road-base road-border size-sec-border" d="M 260,-20 L 260,380" />
-    <path class="road-base road-border size-main-border" d="M -20,200 L 180,200 L 270,110 L 380,110" />
-  </g>
-
-  <g id="road-fills">
-    <path class="road-base road-fill size-sec-fill" d="M -20,70 L 380,70" />
-    <path class="road-base road-fill size-sec-fill" d="M -20,290 L 380,290" />
-    <path class="road-base road-fill size-sec-fill" d="M 80,-20 L 80,380" />
-    <path class="road-base road-fill size-sec-fill" d="M 260,-20 L 260,380" />
-    <path class="road-base road-fill size-main-fill" d="M -20,200 L 180,200 L 270,110 L 380,110" />
-  </g>
-
-  <g id="route">
-    <path class="route-border" d="M 80,200 L 180,200 L 265,115" />
-    <path class="route-fill" d="M 80,200 L 180,200 L 265,115" />
-  </g>
-
-  <g id="origin-marker">
-    <circle class="origin-outer" cx="80" cy="200" r="10" />
-    <circle class="origin-inner" cx="80" cy="200" r="4.5" />
-  </g>
-
-  <g id="destination-marker" transform="translate(265, 115)" filter="url(#pin-shadow)">
-    <path class="destination-pin" d="M 0,0 C -7,-7 -12,-14 -12,-20 C -12,-27 -7,-32 0,-32 C 7,-32 12,-27 12,-20 C 12,-14 7,-7 0,0 Z"/>
-    <circle class="destination-dot" cx="0" cy="-20" r="4.5" />
-  </g>
-</svg>
                 </div>
               </div>
             </div>
             <div class="servicio-copy">
-              <h3>Que te encuentren con información completa y coherente.</h3>
-              <p> Creamos u optimizamos tu Perfil de Negocio en Google Maps para mejorar la visibilidad de tu local y facilitar que tus clientes encuentren toda la información que necesitan. </p>
+              <h3>Que sepan cómo llegar a tu local.</h3>
+              <p>Actualizamos tu perfil en Google Maps con fotos, horarios y ubicación para que tus clientes puedan planificar su visita.</p>
             </div>
-                    </article>
-        </div>
+          </article>
 
-          <div class="revelar revelar-delay-2" data-col="6" data-col-md="6">
-          <article class="servicio-card landing" data-inclinacion="5">
+          <article class="servicio-card landing fondo-ondas revelar revelar-delay-2" data-col="6" data-col-md="6">
             <div class="servicio-top">
               <span class="servicio-indice">02 · Landing page</span>
               <span class="servicio-icono" aria-hidden="true">
                 <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="4" width="18" height="16" rx="2" stroke="currentColor" stroke-width="1.8"/><path d="M3 8h18M7 6h.01M10 6h.01" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
               </span>
             </div>
-            <div class="servicio-visual servicio-visual--ancha" aria-hidden="true">
-              <div class="visual-landing">
-                <div class="ventana-web">
-                  <div class="ventana-barra"><i></i><i></i><i></i></div>
-                  <div class="ventana-contenido"><b>Una página que se entiende y se recuerda.</b></div>
-                </div>
-              </div>
+            <div class="servicio-visual servicio-visual--sitio" aria-hidden="true">
+              <img src="images/sitio-ramen.svg" width="540" height="258" alt="" loading="lazy">
             </div>
             <div class="servicio-copy">
               <h3>Una página propia que convierte atención en acción.</h3>
               <p>Creamos una landing page sencilla y adaptada a tu negocio para contar quién eres, cómo nace el proyecto, qué hace especial al local y qué experiencia pueden esperar tus clientes.</p>
             </div>
-                    </article>
-        </div>
+          </article>
 
-          <div class="revelar revelar-delay-3" data-col="4" data-col-md="6">
-          <article class="servicio-card carta" data-inclinacion="6">
+          <article class="servicio-card carta fondo-ondas revelar revelar-delay-3" data-col="4" data-col-md="6">
             <div class="servicio-top">
               <span class="servicio-indice">03 · Carta digital</span>
               <span class="servicio-icono" aria-hidden="true">
@@ -344,85 +251,49 @@
               </span>
             </div>
             <div class="servicio-visual servicio-visual--carta" aria-hidden="true">
-              <div class="menu-editor">
-                <div class="menu-editor__head">
-                  <div class="menu-editor__title">
-                    <small>Carta digital</small>
-                    <strong>Menú de la casa</strong>
-                  </div>
-                  <span class="menu-editor__status"><i></i> Editable</span>
+              <div class="muestra-servicio muestra-carta">
+                <div class="muestra-cabecera">
+                  <strong>Menú de la casa</strong>
+                  <span class="carta-publicada">En línea</span>
                 </div>
-
-                <div class="menu-editor__tabs">
-                  <span>Especialidades</span>
-                  <span>Entradas</span>
-                  <span>Bebidas</span>
-                  <span>Postres</span>
+                <div class="plato">
+                  <img src="images/ramen-thumb.jpg" alt="" loading="lazy">
+                  <div><small>Especialidades</small><b>Ramen de la casa</b></div>
+                  <span>$9.900</span>
                 </div>
-
-                <div class="menu-editor__list">
-                  <article class="menu-editor__item">
-                    <span class="menu-editor__thumb"><img src="images/ramen-thumb.jpg" alt="" loading="lazy"></span>
-                    <div class="menu-editor__item-copy">
-                      <b>Ramen de la casa</b>
-                      <small>Disponible · imagen publicada</small>
-                    </div>
-                    <div class="menu-editor__price">
-                      <span>$9.900</span>
-                      <span class="menu-editor__edit">Editar</span>
-                    </div>
-                  </article>
-
-                  <article class="menu-editor__item">
-                    <span class="menu-editor__thumb alt"><img src="images/gyozas-thumb.jpg" alt="" loading="lazy"></span>
-                    <div class="menu-editor__item-copy">
-                      <b>Gyosas artesanales</b>
-                      <small>Disponible · stock actualizado</small>
-                    </div>
-                    <div class="menu-editor__price">
-                      <span>$4.500</span>
-                      <span class="menu-editor__edit">Editar</span>
-                    </div>
-                  </article>
-                </div>
-
-                <div class="menu-editor__toolbar">
-                  <strong>Agregar producto</strong>
-                  <span>Precios · imágenes · disponibilidad</span>
+                <div class="plato">
+                  <img src="images/gyozas-thumb.jpg" alt="" loading="lazy">
+                  <div><small>Entradas</small><b>Gyozas artesanales</b></div>
+                  <span>$4.500</span>
                 </div>
               </div>
             </div>
-            <div class="escamas-carta" aria-hidden="true"></div>
             <div class="servicio-copy">
-              <h3>Contenido editable sin depender de una reimpresión.</h3>
-              <p>Gestiona tu carta digital en tiempo real: categorías, productos, imágenes, precios y disponibilidad, directamente desde el celular.</p>
+              <h3>Tu carta al día, desde el celular.</h3>
+              <p>En Taberú puedes cambiar precios, fotos y disponibilidad. Tu carta QR se actualiza en tiempo real.</p>
+              <a class="enlace-taberu" href="#taberu">Explorar Taberú <span aria-hidden="true">→</span></a>
             </div>
-                    </article>
-        </div>
+          </article>
 
-          <div class="revelar revelar-delay-4" data-col="4" data-col-md="6">
-          <article class="servicio-card audiovisual" data-inclinacion="6">
+          <article class="servicio-card audiovisual revelar revelar-delay-4" data-col="4" data-col-md="6">
             <div class="servicio-top">
-              <span class="servicio-indice">04 · Fotografía de Espacios</span>
+              <span class="servicio-indice">04 · Fotografía de espacios</span>
               <span class="servicio-icono" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="6" width="14" height="12" rx="2" stroke="currentColor" stroke-width="1.8"/><path d="m17 10 4-2v8l-4-2v-4Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round">
+                  <path d="M3 6h4l2-3h6l2 3h4v14H3Z"/><circle cx="12" cy="13" r="4"/>
+                </svg>
               </span>
             </div>
-            <div class="servicio-visual servicio-visual--camara" aria-hidden="true">
-              <div class="visual-camara">
-                <div class="lente-grande"></div>
-                <span class="rec-indicador">REC</span>
-              </div>
+            <div class="servicio-visual servicio-visual--foto" aria-hidden="true">
+              <img class="visor" src="images/visor.svg" width="360" height="245" alt="" loading="lazy">
             </div>
             <div class="servicio-copy">
-              <h3>Imágenes dirigidas para mostrar por qué elegirte.</h3>
-              <p>Fotografías de los espacios del local, cuidadosamente ambientadas para potenciar su atractivo visual, incluyendo mesas, platos y elementos decorativos que complementen la composición.</p>
+              <h3>Que se sienta el ambiente de tu local.</h3>
+              <p>Cuidamos la luz, el encuadre y los detalles para mostrar tus espacios y tus platos tal como los disfrutará el cliente.</p>
             </div>
-                    </article>
-        </div>
+          </article>
 
-          <div class="revelar revelar-delay-5" data-col="4" data-col-md="12">
-          <article class="servicio-card reputacion" data-inclinacion="6">
+          <article class="servicio-card reputacion fondo-ondas revelar revelar-delay-5" data-col="4" data-col-md="12">
             <div class="servicio-top">
               <span class="servicio-indice">05 · Reputación</span>
               <span class="servicio-icono" aria-hidden="true">
@@ -430,120 +301,237 @@
               </span>
             </div>
             <div class="servicio-visual servicio-visual--reputacion" aria-hidden="true">
-              <div class="visual-reputacion">
-                <div class="resenas-grid">
-                  <div class="resena-burbuja">
+              <div class="muestra-servicio muestra-resenas">
+                <div class="resenas-resumen">
+                  <strong>4,6</strong>
+                  <div><span class="estrellas">★★★★★</span><small>128 reseñas en Google</small></div>
+                </div>
+                <div class="resena">
+                  <div class="muestra-cabecera">
                     <span class="resena-avatar">M</span>
-                    <div class="resena-meta">
-                      <b>María P.</b>
-                      <small>Google</small>
-                    </div>
-                    <div class="estrellas">★★★★★</div>
-                    <p>La información estaba clara y fue muy fácil llegar al local.</p>
+                    <b>María P.</b>
+                    <span class="estrellas">★★★★★</span>
                   </div>
-
-                  <div class="resena-burbuja">
-                    <span class="resena-avatar">D</span>
-                    <div class="resena-meta">
-                      <b>Diego R.</b>
-                      <small>Google</small>
-                    </div>
-                    <div class="estrellas" aria-label="4 de 5 estrellas">★★★★☆</div>
-                    <p>Las fotos muestran tal cual la experiencia. Muy recomendado.</p>
-                  </div>
-
-                  <div class="resena-burbuja">
+                  <p>Fue muy fácil llegar al local.</p>
+                </div>
+                <div class="resena">
+                  <div class="muestra-cabecera">
                     <span class="resena-avatar">C</span>
-                    <div class="resena-meta">
-                      <b>Camila S.</b>
-                      <small>Google</small>
-                    </div>
-                    <div class="estrellas">★★★★★</div>
-                    <p>Encontré la carta al tiro y pude revisar todo antes de ir.</p>
+                    <b>Camila S.</b>
+                    <span class="estrellas">★★★★★</span>
                   </div>
+                  <p>Pude ver la carta antes de ir.</p>
                 </div>
               </div>
             </div>
             <div class="servicio-copy">
-              <h3>Menos fricción para obtener reseñas reales.</h3>
-              <p>Facilitamos el acceso a tu carta digital mediante QR en mesa y utilizamos tecnología NFC para dirigir a tus clientes directamente a tu perfil de Google, haciendo más simple y natural el proceso de dejar una reseña.</p>
+              <h3>Facilita las reseñas en Google.</h3>
+              <p>Comparte un enlace directo para que tus clientes puedan dejar una reseña en Google desde el celular.</p>
             </div>
-                    </article>
-        </div>
+          </article>
         </div>
       </div>
     </section>
 
-    <section class="seccion control-continuacion" id="control">
-      <div class="contenedor control-grid">
-        <div class="control-copy revelar">
-          <p class="etiqueta">Autogestión real</p>
-          <h2 class="control-titulo-manifiesto"><em>No diseñamos piezas aisladas.</em></h2>
-          <p class="bajada-seccion">
-            Gestiona tu carta gastronómica en tiempo real desde un mismo lugar. Crea categorías y productos, actualiza sus precios, imágenes y disponibilidad, podrás configurar los accesos de tus colaboradores según sus funciones.
-          </p>
+    <section class="taberu seccion-clara" id="taberu" aria-labelledby="titulo-taberu">
+      <span id="control" aria-hidden="true"></span>
+      <svg class="simbolos" aria-hidden="true" width="0" height="0" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <symbol id="ico-mesas" viewBox="0 0 24 24">
+            <rect x="5" y="5" width="14" height="14" rx="3"/>
+            <path d="M9 2h6M9 22h6M2 9v6M22 9v6"/>
+          </symbol>
+          <symbol id="ico-carta" viewBox="0 0 24 24">
+            <path d="M6 3h13v18H6a3 3 0 0 1-3-3V6a3 3 0 0 1 3-3ZM3 18a3 3 0 0 1 3-3h13M8 7h6M8 11h4"/>
+          </symbol>
+          <symbol id="ico-cocina" viewBox="0 0 24 24">
+            <path d="M6 14a5 5 0 1 1 1-10 6 6 0 0 1 10 0 5 5 0 1 1 1 10v7H6ZM6 17h12M10 13l-1-3m5 3 1-3"/>
+          </symbol>
+          <symbol id="ico-caja" viewBox="0 0 24 24">
+            <path d="M4 9h16l2 8v4H2v-4ZM2 17h20M8 9V6M5 3h6v3H5ZM6 13h.5m3 0h.5m4 0h4"/>
+          </symbol>
+          <symbol id="ico-grafico" viewBox="0 0 24 24"><path d="M4 3v17h17M9 15v-4m5 4V5m5 10V8"/></symbol>
+        </defs>
+      </svg>
+      <div class="contenedor taberu-grid">
+        <div class="taberu-intro">
+          <div class="taberu-marca">
+            <img src="images/taberu.svg" width="132" height="50" alt="Taberú">
+            <span>Software para<br>restaurantes</span>
+          </div>
+          <h2 id="titulo-taberu">De la carta al <strong>cierre de caja.</strong></h2>
+          <p>Taberú conecta al equipo de salón con cocina y caja. Sigue cada pedido desde tu celular, tablet o computador.</p>
+        </div>
 
-          <div class="control-lista">
-            <article class="control-item">
-              <span>01</span>
-              <div><h3>Actualiza tu carta</h3><p>Crea, edita o elimina categorías y productos. Modifica precios, imágenes y contenido cuando lo necesites..</p></div>
-            </article>
-            <article class="control-item">
-              <span>02</span>
-              <div><h3>Gestionar disponibilidad</h3><p>Controla qué productos están disponibles y comunícalo con estados como “Sin stock”, “Se va pronto” o “Próximamente”.</p></div>
-            </article>
-            <article class="control-item">
-              <span>03</span>
-              <div><h3>Asigna accesos según el rol de cada usuario</h3><p>Permite que cada persona pueda gestionar únicamente lo que le corresponde.</p></div>
-            </article>
+        <div class="taberu-recorrido">
+          <div class="taberu-opciones" role="group" aria-label="Explorar las funciones de Taberú">
+            <button type="button" aria-controls="vista-dashboard" aria-pressed="true"><svg aria-hidden="true"><use href="#ico-grafico"/></svg>Dashboard</button>
+            <button type="button" aria-controls="vista-carta" aria-pressed="false"><svg aria-hidden="true"><use href="#ico-carta"/></svg>Carta</button>
+            <button type="button" aria-controls="vista-mesas" aria-pressed="false"><svg aria-hidden="true"><use href="#ico-mesas"/></svg>Mesas</button>
+            <button type="button" aria-controls="vista-cocina" aria-pressed="false"><svg aria-hidden="true"><use href="#ico-cocina"/></svg>Cocina</button>
+            <button type="button" aria-controls="vista-caja" aria-pressed="false"><svg aria-hidden="true"><use href="#ico-caja"/></svg>Caja</button>
+          </div>
+          <div class="taberu-detalle" aria-live="polite" aria-atomic="true">
+            <p id="vista-dashboard">Compara las ventas por día, revisa las propinas y mide la atención por sucursal, desde las mesas atendidas hasta los tiempos de cocina.</p>
+            <p id="vista-carta" hidden>Publica el menú del día, ajusta precios y marca los platos agotados. Tus clientes ven los cambios al abrir la carta QR.</p>
+            <p id="vista-mesas" hidden>Arma el plano de tu local, toma pedidos y revisa qué mesas están libres o tienen platos listos para servir.</p>
+            <p id="vista-cocina" hidden>Envía pedidos a cocina o barra con sus indicaciones. El mesero recibe un aviso cuando puede retirar los platos.</p>
+            <p id="vista-caja" hidden>Aplica descuentos, cobra la cuenta y cuadra cada caja por turno. Registra el efectivo que dejas para el siguiente turno.</p>
           </div>
         </div>
 
-        <div class="panel-3d revelar" data-panel-3d role="img" aria-label="Panel tridimensional de administración para carta digital, landing page y Google">
-          <div class="panel-rig">
-            <div class="panel-app" aria-hidden="true">
-              <aside class="panel-lateral">
-                <div class="panel-logo"><i>招</i><span>Nekocio</span></div>
-                <div class="panel-nav">
-                  <span class="activo">Resumen</span>
-                  <span>Categorías</span>
-                  <span>Productos</span>
-                  <span>Usuarios</span>
+        <div class="taberu-escena" aria-hidden="true" data-vista="dashboard">
+          <div class="taberu-sol"></div>
+          <div class="taberu-tablet">
+            <div class="taberu-lateral">
+              <b><img src="images/gato-taberu.svg" alt="" loading="lazy">Taberú<span>.</span></b>
+              <small>MI NEGOCIO</small>
+              <span class="nav-dashboard"><svg><use href="#ico-grafico"/></svg>Dashboard</span>
+              <span class="nav-carta"><svg><use href="#ico-carta"/></svg>Carta</span>
+              <span class="nav-mesas"><svg><use href="#ico-mesas"/></svg>Toma de pedidos</span>
+              <span class="nav-cocina"><svg><use href="#ico-cocina"/></svg>Cocina</span>
+              <span class="nav-caja"><svg><use href="#ico-caja"/></svg>Caja</span>
+              <div>Bar Tokyo</div>
+            </div>
+            <div class="taberu-pantalla">
+              <div class="taberu-barra"><b>Bar Tokyo</b> Santiago</div>
+              <div class="taberu-vista ejemplo-mesas">
+                <strong>Toma de pedidos</strong>
+                <div class="taberu-filtros"><b>Todo el piso</b><span>Interior</span><span>Terraza</span></div>
+                <div class="taberu-plano">
+                  <img src="images/plano-taberu.svg" alt="" width="520" height="316" loading="lazy">
                 </div>
-              </aside>
-              <div class="panel-contenido">
-                <div class="panel-cabecera"><strong>Tú negocio</strong></div>
-                <div class="panel-resumen">
-                  <article><small>Carta</small><b>54 productos</b></article>
-                  <article><small>Carta</small><b>12 categorías</b></article>
-                  <article><small>Usuarios</small><b>4 colaboradores</b></article>
+                <div class="taberu-leyenda"><span>Libre</span><span>Abierta</span><span>Con pedidos</span><span>Pedido listo</span></div>
+              </div>
+              <div class="taberu-vista ejemplo-carta">
+                <strong>Carta digital</strong>
+                <div class="taberu-filtros"><b>Productos</b><span>Categorías</span><span>Promociones</span></div>
+                <div class="taberu-fila">
+                  <img src="images/ramen-thumb.jpg" alt="" loading="lazy">
+                  <div>Ramen de la casa<small>Especialidades</small></div>
+                  <div>$9.900<small>Disponible</small></div>
                 </div>
-                <div class="panel-tabla">
-                  <div class="panel-tabla-linea"><span>Nombre</span><span>Categoría</span><span>Acción</span></div>
-                  <div class="panel-tabla-linea"><span>Especialidad de la casa</span><span>Almuerzos</span><span>Editar</span></div>
-                  <div class="panel-tabla-linea"><span>Cóctel de autor</span><span>Coctelería</span><span>Editar</span></div>
-                  <div class="panel-tabla-linea"><span>Paella</span><span>Menú día Lunes</span><span>Editar</span></div>
-                  <div class="panel-tabla-linea"><span>Ossobuco</span><span>Menú día Viernes</span><span>Editar</span></div>
+                <div class="taberu-fila">
+                  <img src="images/gyozas-thumb.jpg" alt="" loading="lazy">
+                  <div>Gyozas artesanales<small>Entradas</small></div>
+                  <div>$4.500<small>Disponible</small></div>
+                </div>
+              </div>
+              <div class="taberu-vista ejemplo-cocina">
+                <strong>Cocina</strong>
+                <div class="taberu-filtros"><b>Comandas</b><span>Por preparar</span><span>Listas</span></div>
+                <div class="taberu-comandas">
+                  <div><b>Mesa 2</b><small>En preparación</small><span>2 × Ramen<em>Sin cebollín</em></span><span>1 × Gyozas</span></div>
+                  <div><b>Mesa 6</b><small>Listo para retirar</small><span>2 × Ramen</span><span>1 × Gyozas</span></div>
+                </div>
+              </div>
+              <div class="taberu-vista ejemplo-caja">
+                <strong>Cierre de caja</strong>
+                <div class="taberu-filtros"><b>Caja Interior</b> Caja Terraza</div>
+                <div class="taberu-balance">
+                  <span>Ventas del turno<b>$428.500</b></span>
+                  <svg viewBox="0 0 300 74">
+                    <path stroke="#dedbd6" stroke-dasharray="3 3" d="M0 15H300M0 40H300M0 65H300"/>
+                    <path fill="#d91a2c" d="M5 49h23v22H5zM38 29h23v42H38zM71 6h23v65H71zM104 18h23v53h-23zM137 38h23v33h-23zM170 53h23v18h-23zM203 39h23v32h-23zM236 13h23v58h-23zM269 24h23v47h-23z"/>
+                  </svg>
+                  <span>Efectivo<b>$116.000</b></span>
+                  <span>Tarjetas<b>$312.500</b></span>
+                </div>
+              </div>
+              <div class="taberu-vista ejemplo-dashboard">
+                <strong>Dashboard</strong>
+                <div class="taberu-filtros"><b>Resumen semanal</b></div>
+                <div class="taberu-metricas">
+                  <div>Ventas<b>$3.248.000</b><small>160 cuentas</small></div>
+                  <div>Propinas<b>$292.320</b><small>9 % de las ventas</small></div>
+                  <div>Atención<b>160 mesas</b><small>372 personas</small></div>
+                </div>
+                <div class="taberu-tendencia">
+                  <b>Ventas por día</b>
+                  <svg viewBox="0 0 360 110" fill="none">
+                    <defs>
+                      <linearGradient id="relleno-ventas" x2="0" y2="1">
+                        <stop stop-color="#d91a2c" stop-opacity=".24"/>
+                        <stop offset="1" stop-color="#d91a2c" stop-opacity=".02"/>
+                      </linearGradient>
+                    </defs>
+                    <path d="M55 8H341M55 48H341M55 88H341" stroke="#ddd9d2" stroke-dasharray="4 3"/>
+                    <path d="M55 88V60L102 50 149 53.2 196 44 243 32 290 16 337 36V88Z" fill="url(#relleno-ventas)"/>
+                    <g stroke="#d91a2c" stroke-width="2.5" fill="white">
+                      <path d="M55 60L102 50 149 53.2 196 44 243 32 290 16 337 36" fill="none"/>
+                      <circle cx="55" cy="60" r="3"/><circle cx="102" cy="50" r="3"/>
+                      <circle cx="149" cy="53.2" r="3"/><circle cx="196" cy="44" r="3"/>
+                      <circle cx="243" cy="32" r="3"/><circle cx="290" cy="16" r="4" fill="#d91a2c"/>
+                      <circle cx="337" cy="36" r="3"/>
+                    </g>
+                    <g fill="#595450" font-size="11" text-anchor="end">
+                      <text x="44" y="12">$800 mil</text><text x="44" y="52">$400 mil</text><text x="44" y="92">$0</text>
+                    </g>
+                    <g fill="currentColor" font-size="11" text-anchor="middle">
+                      <text x="55" y="105">Lun</text><text x="102" y="105">Mar</text>
+                      <text x="149" y="105">Mié</text><text x="196" y="105">Jue</text>
+                      <text x="243" y="105">Vie</text><text x="290" y="105">Sáb</text><text x="337" y="105">Dom</text>
+                    </g>
+                  </svg>
                 </div>
               </div>
             </div>
+          </div>
 
-            <div class="panel-flotante edicion" aria-hidden="true">
-              <small>Edición rápida</small>
-              <b>Carta actualizable</b>
-              <p>Nuevas categorías, nuevos productos y actualización de precios sin complicaciones.</p>
+          <div class="taberu-movil">
+            <div class="taberu-barra"><b>Bar Tokyo</b></div>
+            <div class="taberu-vista ejemplo-mesas ejemplo-cocina">
+              <strong>Estado de pedidos</strong>
+              <div class="taberu-ticket">
+                <b>Mesa 6</b>
+                <small>Listo para retirar</small>
+                <img src="images/ramen-thumb.jpg" alt="" loading="lazy">
+                <span>2 × Ramen de la casa</span><span>1 × Gyozas artesanales</span>
+                <b class="taberu-accion">✓ &nbsp; Marcar entregado</b>
+              </div>
             </div>
-
-            <div class="panel-flotante google">
-              <small>Demo interactiva</small>
-              <b>Prueba con una demo gratuita</b>
-              <p>Explora una demo y revisa nuestro servicio de gestión de carta digital.</p>
-              <span class="panel-demo-boton" aria-disabled="true">
-                <span class="panel-demo-boton__texto">Probar <span class="panel-demo-boton__texto-secundario">demo</span></span>
-                <span class="panel-demo-boton__proximamente" aria-hidden="true">Próximamente</span>
-              </span>
+            <div class="taberu-vista ejemplo-carta">
+              <strong>Especialidades</strong>
+              <div class="taberu-ticket">
+                <img src="images/ramen-thumb.jpg" alt="" loading="lazy">
+                <b>Ramen de la casa</b>
+                <span>Fideos, cerdo, huevo y cebollín en caldo de miso.</span>
+                <b>$9.900</b>
+              </div>
+            </div>
+            <div class="taberu-vista ejemplo-caja">
+              <strong>Cuenta · Mesa 6</strong>
+              <div class="taberu-ticket">
+                <span>2 × Ramen de la casa</span><b>$19.800</b>
+                <span>1 × Gyozas artesanales</span><b>$4.500</b>
+                <hr>
+                <span>Total de la cuenta</span><b>$24.300</b>
+                <b class="taberu-accion">Cobrar</b>
+              </div>
+            </div>
+            <div class="taberu-vista ejemplo-dashboard">
+              <strong>Atención</strong>
+              <div class="taberu-ticket">
+                <b>372 personas</b>
+                <span>160 mesas atendidas</span>
+                <hr>
+                <b>Tiempo promedio por estación</b>
+                <span>Cocina · 16 min</span>
+                <meter min="0" max="20" value="16"></meter>
+                <span>Barra · 6 min</span>
+                <meter min="0" max="20" value="6"></meter>
+              </div>
             </div>
           </div>
+        </div>
+
+        <div class="taberu-panel-demo">
+          <h3>PRUEBA TABERÚ</h3>
+          <p>Podrás tomar un pedido, enviarlo a cocina y cerrar la mesa en un restaurante de ejemplo.</p>
+          <button class="boton boton-oscuro taberu-demo" type="button" disabled>
+            Ver demo
+            <span>Próximamente</span>
+          </button>
         </div>
       </div>
     </section>
@@ -574,7 +562,7 @@
 
           <article class="paso revelar">
             <div class="paso-numero">04</div>
-            <div class="paso-contenido"><small>CONSTRUCCIÓN</small><h3>Conectamos todas las piezas.</h3><p>Creamos la landing y la carta digital, integramos Google Maps y preparamos los accesos mediante QR y NFC para conectar la experiencia física con la digital.</p></div>
+            <div class="paso-contenido"><small>CONSTRUCCIÓN</small><h3>Conectamos todas las piezas.</h3><p>Creamos tu página web y tu carta digital, integramos Google Maps y preparamos los códigos QR para que tus clientes puedan consultar la carta desde la mesa.</p></div>
           </article>
 
           <article class="paso revelar">
@@ -588,7 +576,7 @@
 
   <footer class="contacto" id="contacto">
     <div class="contenedor">
-      <div class="contacto-panel revelar">
+      <div class="contacto-panel fondo-ondas revelar">
         <img class="contacto-logo" src="images/simbolo.png" alt="" aria-hidden="true">
         <h2>Haz que tu negocio <span>invite a entrar.</span></h2>
         <p>Revisamos cómo se presenta hoy tu negocio en digital y definimos las piezas necesarias para mejorar su visibilidad, transmitir mejor su propuesta y facilitar que tus clientes encuentren, consulten e interactúen con tu negocio.</p>
@@ -598,7 +586,7 @@
             Solicitar evaluación
             <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
           </button>
-          <a class="boton boton-secundario" href="https://wa.me/" data-magnetico>Conversar por WhatsApp</a>
+          <a class="boton boton-secundario" href="https://wa.me/56990011672" data-magnetico>Conversar por WhatsApp</a>
         </div>
       </div>
 
@@ -609,6 +597,7 @@
         <p class="pie-descripcion"><strong>Nekocio</strong><span>© 2026 · Presencia digital para negocios locales</span></p>
         <div class="pie-enlaces">
           <a href="#servicios">Servicios</a>
+          <a href="#taberu">Taberú</a>
           <a href="#proceso">Proceso</a>
           <a href="#contacto">Contacto</a>
         </div>
@@ -634,6 +623,7 @@
         </div>
         <div class="campo-trampa" aria-hidden="true"><label for="sitio-web">Sitio web</label><input id="sitio-web" name="website" type="text" tabindex="-1" autocomplete="off"></div>
         <div class="turnstile-contacto" id="turnstile-contacto"></div>
+        <button class="verificacion-reintento" id="reintentar-verificacion" type="button" hidden>Reintentar verificación</button>
         <p class="modal-contacto__estado" id="estado-formulario" role="status" aria-live="polite"></p>
         <div class="modal-contacto__acciones">
           <button class="boton boton-secundario boton-cerrar-formulario" type="button" data-cerrar-modal-contacto>Cerrar</button>
@@ -643,7 +633,6 @@
     </div>
   </dialog>
 
-  <script src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit" async defer></script>
   <script src="js/main.js" defer></script>
   <script src="js/contacto.js" defer></script>
 </body>

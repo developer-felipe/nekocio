@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72" width="72" height="72">
+  <defs>
+    <!-- Los arcos interiores terminan en el contorno de la fila anterior. -->
+    <g id="escama" fill="none" stroke="white" stroke-linecap="round">
+      <path d="M-36 0a36 36 0 0 0 72 0" stroke-width="1.8"/>
+      <path d="M-25.96 -1.43a26 26 0 1 0 51.92 0" stroke-width="1.3" opacity=".76"/>
+      <path d="M-17.2 -5.3a18 18 0 1 0 34.4 0" stroke-width="1.1" opacity=".52"/>
+    </g>
+  </defs>
+  <use href="#escama" x="36" y="36"/>
+  <use href="#escama"/>
+  <use href="#escama" x="72"/>
+  <use href="#escama" y="72"/>
+  <use href="#escama" x="72" y="72"/>
+  <use href="#escama" x="36" y="-36"/>
+</svg>

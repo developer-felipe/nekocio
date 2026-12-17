@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 120">
+  <title>Ruta hasta el restaurante</title>
+  <rect width="300" height="120" fill="#eaece9"/>
+  <path fill="#c1e5c6" d="M0 24h51v42H0zM100 90h39v30h-39zM220 77h60v43h-60z"/>
+  <path fill="#a9d9fa" d="M210 0h90v47c-36 0-65-17-90-47Z"/>
+  <g fill="none" stroke="#fff" stroke-width="4">
+    <path d="M22 0v120M51 0v120M72 0v120M103 0v78M135 0v120M164 0v120M194 0v65M240 0v120M280 48v72"/>
+    <path d="M0 24h164M0 43h135M22 61h142M0 78h135M0 96h165M164 38h70M164 58h136M164 81h136M194 100h106"/>
+    <path d="M-5 115 51 78H135L164 58H305M97 -6l38 30 29 34 49 68M188 -6l117 78" stroke="#d9dede" stroke-width="11"/>
+    <path d="M-5 115 51 78H135L164 58H305M97 -6l38 30 29 34 49 68M188 -6l117 78" stroke-width="9"/>
+    <path d="M72 78H135L164 58H209" stroke="#3277ee" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <circle cx="72" cy="78" r="14" fill="#377cf2" opacity=".16"/>
+  <circle cx="72" cy="78" r="8" fill="#3277ee" stroke="white" stroke-width="3"/>
+  <ellipse cx="209" cy="59" rx="9" ry="2.6" fill="#321017" opacity=".23"/>
+  <path fill="#df2334" d="M209 60C205 53 196 48 196 40a13 13 0 0 1 26 0c0 8-9 13-13 20Z"/>
+  <circle cx="209" cy="40" r="5" fill="white"/>
+</svg>

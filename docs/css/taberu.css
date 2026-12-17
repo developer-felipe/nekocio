@@ -1,0 +1,482 @@
+.taberu {
+  position: relative;
+  isolation: isolate;
+  overflow: clip;
+  padding: var(--espacio-seccion) 0;
+}
+#control {
+  position: absolute;
+  top: 0;
+  scroll-margin-top: var(--margen-ancla, 86px);
+}
+.taberu-grid {
+  width: min(92%, 1480px);
+  display: grid;
+  grid-template-columns: minmax(0, 38fr) minmax(0, 58fr);
+  align-items: center;
+  column-gap: 4%;
+}
+.taberu-intro { align-self: end }
+.taberu-marca {
+  --ancho-logo: clamp(110px, 9vw, 146px);
+  display: flex;
+  align-items: flex-start;
+  text-align: center;
+  gap: 18px;
+}
+.taberu-marca img { width: var(--ancho-logo); height: auto }
+.taberu-marca span {
+  /* El centro de las letras de Taberú está a 1105 unidades del borde superior del SVG. */
+  margin-top: max(0px, calc(var(--ancho-logo) * 1105 / 3887.8 - 1lh));
+  border-left: 1px solid #c7c3bb;
+  padding-left: 18px;
+  color: #595450;
+  font-size: var(--tamano-etiqueta);
+  font-weight: 700;
+  line-height: 1.35;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+.taberu h2 {
+  margin: 32px 0 20px;
+  font-size: clamp(44px, 5.05vw, 82px);
+  letter-spacing: -.065em;
+  line-height: 1.02;
+}
+.taberu h2 strong {
+  color: var(--color-rojo);
+  display: block;
+}
+.taberu p {
+  margin: 0;
+  line-height: 1.5;
+  color: #494541;
+  max-width: 47ch;
+}
+.taberu-intro p { font-size: clamp(17px, 1.3vw, 21px) }
+.taberu-recorrido { margin: 30px 0 24px }
+.taberu-opciones {
+  display: grid;
+  grid-template-columns: minmax(max-content, 1.26fr) repeat(4, 1fr);
+  gap: clamp(4px, .5vw, 8px);
+}
+.taberu-opciones button {
+  position: relative;
+  border: 1px solid #d6d1c8;
+  background: transparent;
+  border-radius: 14px;
+  padding: 14px 4px;
+  display: grid;
+  justify-items: center;
+  gap: 8px;
+  cursor: pointer;
+  font-weight: 700;
+  font-size: clamp(13px, 1.08vw, 15px);
+  transition: background .2s, border-color .2s;
+}
+.taberu-opciones button:hover { background: white; border-color: #9c9690 }
+.taberu-opciones button::after {
+  content: "";
+  position: absolute;
+  opacity: 0;
+  width: min(32%, 36px);
+  aspect-ratio: 44 / 48;
+  right: 0;
+  top: 18%;
+  background: url("../images/dedo-taberu.svg") center / contain no-repeat;
+  filter: drop-shadow(0 2px 2px #30111630);
+  pointer-events: none;
+  transform-origin: 30% 27%;
+}
+.taberu-opciones .taberu-siguiente::after { opacity: 1 }
+@media (prefers-reduced-motion: no-preference) {
+  .taberu-opciones button::after { transition: opacity .14s ease-out }
+  .taberu-opciones .taberu-siguiente::after { transition: opacity .42s ease-in-out .14s }
+  .taberu-opciones.visible .taberu-siguiente::after {
+    animation: indicar-toque 1.45s ease-in-out .48s 3;
+  }
+  @keyframes indicar-toque {
+    0%, 60%, 100% { transform: translateY(0) scale(1) }
+    20% { transform: translateY(-4px) scale(1.06) }
+    34% { transform: translateY(1px) scale(.88) }
+    46% { transform: translateY(-1px) scale(1.02) }
+  }
+  .taberu-vista, .taberu-detalle p:not([hidden]) {
+    animation: revelar-opacidad .32s ease-out;
+  }
+  .taberu-lateral > span { transition: background-color .22s, color .22s, box-shadow .22s }
+}
+.taberu-opciones [aria-pressed=true], .taberu-opciones [aria-pressed=true]:hover {
+  border-color: var(--color-rojo);
+  background: var(--color-rojo);
+  color: white;
+  box-shadow: 0 6px 15px #d91a2c24;
+}
+.taberu-opciones svg, .taberu-lateral svg {
+  width: 1.5em;
+  height: 1.5em;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.75;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.taberu-detalle {
+  display: grid;
+  margin-top: 16px;
+  font-size: clamp(15px, 1.12vw, 18px);
+}
+/* La descripción más larga reserva el espacio al cambiar de vista. */
+.taberu-detalle p { grid-area: 1 / 1 }
+.taberu-detalle [hidden] { display: block; visibility: hidden }
+.taberu-panel-demo {
+  display: grid;
+  justify-items: center;
+  justify-self: center;
+  align-self: start;
+  width: min(100%, 510px);
+  padding: 14px clamp(14px, 1.5vw, 24px);
+  border: 1px solid var(--linea-clara);
+  border-radius: 22px;
+  background: var(--color-blanco-puro);
+  text-align: center;
+}
+.taberu-panel-demo h3 {
+  margin: 0 0 4px;
+  font-size: clamp(18px, 1.4vw, 20px);
+  letter-spacing: -.04em;
+}
+.taberu-panel-demo p {
+  font-size: 15px;
+  text-wrap: balance;
+}
+.taberu-demo {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  width: min(100%, 360px);
+  min-height: 52px;
+  margin-top: 10px;
+  padding: 0;
+  gap: 0;
+  font-size: clamp(17px, 1.5vw, 19px);
+}
+.taberu-demo span {
+  display: grid;
+  place-items: center;
+  align-self: stretch;
+  padding: 0 1.3em 0 2.2em;
+  background: #b91d2b;
+  clip-path: polygon(1.4em 0, 100% 0, 100% 100%, 0 100%);
+  font-size: var(--tamano-etiqueta-secundaria);
+  letter-spacing: .02em;
+  text-transform: uppercase;
+}
+.taberu-demo:disabled { background: #302e2d; cursor: not-allowed }
+.taberu-demo:disabled::before { display: none }
+.taberu :focus-visible { outline-color: #90410d }
+
+/* Los dispositivos se dimensionan respecto de la ilustración, incluso en tablet. */
+.taberu-escena {
+  container-type: inline-size;
+  grid-area: 1 / 2 / 4 / 3;
+  position: relative;
+  aspect-ratio: 1.37;
+  isolation: isolate;
+  user-select: none;
+}
+.taberu-sol {
+  position: absolute;
+  z-index: -1;
+  top: 50%;
+  left: 64%;
+  width: 81%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  background: linear-gradient(135deg, #ff943f, #ec451c 46%, #cd102c 86%);
+}
+.taberu-sol::before, .taberu-sol::after {
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+}
+.taberu-sol::before {
+  inset: 0;
+  background: var(--patron-escamas) center / 9cqi repeat;
+  opacity: .2;
+}
+.taberu-sol::after {
+  inset: -2.5%;
+  border: 1px solid #e05d3840;
+}
+.taberu-tablet, .taberu-movil {
+  position: absolute;
+  font-size: 1.55cqi;
+  color: var(--texto-negro);
+  overflow: hidden;
+  border: 1.15cqi solid #161519;
+  outline: .18cqi solid #898688;
+  box-shadow: 0 2px 0 2px #373539, 0 4cqi 6cqi -2cqi #411a1945, 0 1.6cqi 2cqi -1cqi #30111647;
+  background: var(--color-blanco);
+}
+.taberu-tablet {
+  width: 80%;
+  height: 84%;
+  top: 6%;
+  display: grid;
+  grid-template-columns: 22% minmax(0, 1fr);
+  border-radius: 3.2cqi;
+}
+.taberu-pantalla, .taberu-movil {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+}
+.taberu-lateral {
+  background: var(--color-negro);
+  padding: 1.45em .7em;
+  display: flex;
+  flex-direction: column;
+  gap: .38em;
+  color: #d3cfce;
+  font-size: .98em;
+  font-weight: 500;
+}
+.taberu-lateral b {
+  display: flex;
+  align-items: center;
+  padding-left: .12em;
+  color: white;
+  font-size: 1.74em;
+  letter-spacing: -.045em;
+}
+.taberu-lateral img { width: 1.78em }
+.taberu-lateral small { margin: 1.7em 1em .6em; font-size: .76em; letter-spacing: .13em }
+.taberu-lateral > span {
+  display: flex;
+  gap: .58em;
+  align-items: center;
+  padding: .88em .66em;
+  border-radius: .5em;
+  font-size: .94em;
+}
+.taberu-lateral svg { width: 1.24em; height: 1.24em }
+.taberu-lateral div {
+  margin: auto .7em 0;
+  padding-top: 1em;
+  border-top: 1px solid #ffffff38;
+  text-align: center;
+}
+[data-vista=dashboard] .nav-dashboard,
+[data-vista=mesas] .nav-mesas, [data-vista=cocina] .nav-cocina,
+[data-vista=carta] .nav-carta, [data-vista=caja] .nav-caja {
+  color: white;
+  background: var(--color-rojo);
+  box-shadow: inset .22em 0 var(--color-naranja-claro);
+}
+.taberu-barra {
+  display: flex;
+  align-items: center;
+  gap: 1.25em;
+  padding: .9em 1.5em;
+  border-bottom: 1px solid #ddd9d2;
+  background: white;
+}
+.taberu-barra b::before { content: "☰"; margin-right: 1em }
+.taberu-vista {
+  display: none;
+  flex: 1;
+  flex-direction: column;
+  padding: 1.1em 1.55em;
+}
+[data-vista=dashboard] .ejemplo-dashboard,
+[data-vista=mesas] .ejemplo-mesas, [data-vista=cocina] .ejemplo-cocina,
+[data-vista=carta] .ejemplo-carta, [data-vista=caja] .ejemplo-caja { display: flex }
+.taberu-vista strong {
+  display: block;
+  font-size: 1.9em;
+  letter-spacing: -.04em;
+  line-height: 1.1;
+  margin-bottom: .54em;
+}
+.taberu-vista strong::after { content: "." }
+.taberu-vista strong::after, .taberu-lateral b span { color: var(--color-rojo) }
+.taberu-plano, .taberu-ticket, .taberu-fila, .taberu-comandas div, .taberu-balance,
+.taberu-metricas div, .taberu-tendencia {
+  border: 1px solid #dfdbd5;
+  border-radius: .65em;
+  background: white;
+  overflow: hidden;
+}
+.taberu-plano img { width: 100%; height: auto }
+.taberu-filtros, .taberu-leyenda {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.2em;
+  font-weight: 600;
+}
+.taberu-filtros b {
+  background: #fff0e9;
+  color: #ab0c22;
+  border-radius: .4em;
+  padding: .38em .72em;
+}
+.taberu-leyenda { flex: 1; margin-top: .65em }
+.taberu-leyenda span { display: flex; gap: .38em; align-items: center }
+.taberu-leyenda span::before {
+  content: "";
+  width: .8em;
+  height: .8em;
+  border-radius: 50%;
+  background: white;
+  border: 1px solid #0004;
+}
+.taberu-leyenda span:nth-child(2)::before { background: #e0b149 }
+.taberu-leyenda span:nth-child(3)::before { background: var(--color-rojo) }
+.taberu-leyenda span:nth-child(4)::before { background: #179653 }
+.taberu-filtros { font-size: 1.12em; margin-bottom: .8em }
+.taberu-fila, .taberu-comandas, .taberu-balance {
+  display: flex;
+  flex: 1;
+  font-size: 1.26em;
+  gap: .85em;
+  font-weight: 600;
+}
+.taberu-fila { align-items: center; justify-content: space-between; padding: .8em }
+.taberu-fila + .taberu-fila { margin-top: .8em }
+.taberu-fila img { width: 5.7em; height: 5.7em; object-fit: cover; border-radius: .5em }
+.taberu-vista small { display: block; margin-top: .36em; font-weight: 500; color: #625e59 }
+.taberu-fila div:last-child small, .taberu-ticket small, .taberu-comandas small {
+  color: #0b683b;
+  background: #dcf6e7;
+  padding: .3em .6em;
+  border-radius: .5em;
+  width: fit-content;
+  margin-inline: auto;
+  font-weight: 700;
+}
+.taberu-comandas div {
+  flex: 1;
+  padding: 1em;
+  border-top: .32em solid #dc9d28;
+  display: grid;
+  grid-template-rows: auto auto 1fr 1fr;
+}
+.taberu-comandas div + div { border-top-color: #179653 }
+.taberu-comandas div:first-child small { color: #784605; background: #fff0ce }
+.taberu-comandas b { font-size: 1.35em }
+.taberu-comandas span { display: block; padding: 1em 0 .35em; border-top: 1px dashed #ddd; margin-top: 1em }
+.taberu-comandas em { display: block; font-size: .85em; color: #aa1023 }
+.taberu-balance { flex-direction: column; justify-content: space-evenly; padding: 1em }
+.taberu-balance span { display: flex; justify-content: space-between; align-items: center }
+.taberu-balance span:first-child b { font-size: 1.45em }
+.taberu-balance svg { width: 100%; height: 6.5em }
+.taberu-metricas {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: .6em;
+  margin-bottom: .75em;
+  font-weight: 600;
+  font-size: 1.1em;
+}
+.taberu-metricas div { padding: .85em .12em; border-top: .22em solid var(--color-rojo) }
+.taberu-metricas div:nth-child(2) { border-top-color: #179653 }
+.taberu-metricas div:nth-child(3) { border-top-color: var(--color-dorado) }
+.taberu-metricas b { display: block; margin-top: .3em; font-size: 1.47em; letter-spacing: -.04em }
+.taberu-tendencia {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  font-size: 1.16em;
+  padding: .5em;
+}
+.taberu-tendencia svg { width: 100%; height: 8.8em }
+.taberu-ticket meter { width: 100%; height: 1.3em }
+
+.taberu-movil {
+  width: 25%;
+  aspect-ratio: .506;
+  right: -2.6%;
+  bottom: 0;
+  border-radius: 3.6cqi;
+  border-width: .78cqi;
+  font-size: 1.42cqi;
+}
+.taberu-movil::before {
+  content: "";
+  background: var(--color-negro);
+  width: 5.6em;
+  height: 1.15em;
+  border-radius: 2em;
+  position: absolute;
+  left: 50%;
+  top: .42em;
+  transform: translateX(-50%);
+}
+.taberu-movil::after {
+  content: "";
+  position: absolute;
+  inset: auto 35% .55em;
+  height: .26em;
+  border-radius: 1em;
+  background: #272325;
+}
+.taberu-movil .taberu-barra { justify-content: center; padding: 2.2em 1em .9em }
+.taberu-movil .taberu-vista { padding: 1.35em .85em 1.8em }
+.taberu-movil strong { font-size: 1.5em }
+.taberu-ticket {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  justify-content: space-evenly;
+  padding: .95em;
+  font-weight: 500;
+  line-height: 1.4;
+}
+.taberu-ticket img { width: 100%; height: 7.3em; object-fit: cover; border-radius: .4em; margin: .7em 0 }
+.ejemplo-carta .taberu-ticket img { height: 11em; margin-top: 0 }
+.taberu-ticket span { display: block; margin: .4em 0 }
+.taberu-ticket > b:first-child { font-size: 1.26em }
+.taberu-ticket hr { border: 0; border-top: 1px dashed #c5beb3; margin: .5em 0 }
+.taberu-accion {
+  display: block;
+  margin-top: 1.1em;
+  padding: .68em .2em;
+  border-radius: .5em;
+  background: var(--color-rojo);
+  color: white;
+  text-align: center;
+}
+
+@media (max-width: 1000px) {
+  .taberu-grid {
+    grid-template-columns: 100%;
+    justify-items: center;
+    text-align: center;
+    max-width: 700px;
+  }
+  .taberu-marca { justify-content: center }
+  .taberu h2 { margin: 22px 0 14px; font-size: clamp(42px, 8vw, 58px) }
+  .taberu-recorrido { width: min(100%, 510px); margin: 22px 0 0 }
+  .taberu-opciones button { padding: 11px 4px; gap: 5px; font-size: clamp(12px, 3.3vw, 14px) }
+  .taberu p { margin: 0 auto }
+  .taberu-detalle { margin-top: 14px }
+  .taberu-escena { grid-area: auto; width: 100%; text-align: left; margin: 30px 0 40px }
+  .taberu-sol { left: 60%; width: 80% }
+}
+@media (max-width: 600px) {
+  .taberu-marca { gap: 12px }
+  .taberu-marca span { padding-left: 12px }
+  .taberu h2 { font-size: clamp(36px, 11.4vw, 52px) }
+  .taberu-intro p { font-size: 16px }
+  .taberu-opciones button { padding-inline: 2px }
+  .taberu-detalle { font-size: 14px }
+  .taberu-escena { aspect-ratio: 1.16; margin: 23px 0 32px }
+  .taberu-tablet { width: 100%; height: 100%; top: 0; grid-template-columns: 100%; font-size: 2.45cqi }
+  .taberu-lateral, .taberu-movil, .taberu-barra { display: none }
+  .taberu-vista { padding: 1.28em }
+  .taberu-sol { width: 88%; left: 69% }
+  .taberu-leyenda { justify-content: space-around; gap: 0; font-size: 1.11em }
+}
